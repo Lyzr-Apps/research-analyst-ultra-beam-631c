@@ -1,0 +1,40 @@
+{
+  "agent_name": "Research Analysis Coordinator",
+  "agent_id": "6999606aceed43b6522c4563",
+  "description": "Coordinates sub-agents to retrieve, parse, and critically analyze research papers; aggregates outputs into a unified structured analysis",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "ultra_concise_summary": "string",
+    "executive_summary": "string",
+    "technical_breakdown": "string",
+    "key_contributions": "string",
+    "critical_findings": "string",
+    "limitations_and_risks": "string",
+    "future_directions": "string",
+    "practical_implications": "string",
+    "paper_title": "string",
+    "paper_authors": "string",
+    "publication_venue": "string",
+    "publication_year": "string",
+    "paper_url": "string",
+    "domain_tags": "string"
+  },
+  "example_response": {
+    "ultra_concise_summary": "sample string",
+    "executive_summary": "sample string",
+    "technical_breakdown": "sample string",
+    "key_contributions": "sample string",
+    "critical_findings": "sample string",
+    "limitations_and_risks": "sample string",
+    "future_directions": "sample string",
+    "practical_implications": "sample string",
+    "paper_title": "sample string",
+    "paper_authors": "sample string",
+    "publication_venue": "sample string",
+    "publication_year": "sample string",
+    "paper_url": "sample string",
+    "domain_tags": "sample string"
+  }
+}

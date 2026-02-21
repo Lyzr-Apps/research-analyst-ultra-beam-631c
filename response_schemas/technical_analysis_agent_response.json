@@ -1,0 +1,26 @@
+{
+  "agent_name": "Technical Analysis Agent",
+  "agent_id": "69996056746ef9435cac7ef5",
+  "description": "Performs deep technical breakdown of methodology, experimental design, datasets, metrics, results, and key contributions from the parsed paper content",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "methodology_breakdown": "string",
+    "experimental_design": "string",
+    "datasets_and_metrics": "string",
+    "results_analysis": "string",
+    "key_contributions": "string",
+    "technical_depth_notes": "string",
+    "reproducibility_assessment": "string"
+  },
+  "example_response": {
+    "methodology_breakdown": "sample string",
+    "experimental_design": "sample string",
+    "datasets_and_metrics": "sample string",
+    "results_analysis": "sample string",
+    "key_contributions": "sample string",
+    "technical_depth_notes": "sample string",
+    "reproducibility_assessment": "sample string"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Query",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Research Analysis Coordinator",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "paper_retrieval",
+      "type": "Agent",
+      "label": "Paper Retrieval Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "technical_analysis",
+      "type": "Agent",
+      "label": "Technical Analysis Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "critical_synthesis",
+      "type": "Agent",
+      "label": "Critical Synthesis Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Structured Analysis",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "manager_agent" },
+    { "source": "manager_agent", "target": "paper_retrieval" },
+    { "source": "manager_agent", "target": "technical_analysis" },
+    { "source": "manager_agent", "target": "critical_synthesis" },
+    { "source": "manager_agent", "target": "output_node" }
+  ],
+  "agents": {
+    "paper_retrieval": {
+      "agent_id": "6999603c0ab3a50ca2485479",
+      "name": "Paper Retrieval Agent",
+      "provider": "Perplexity",
+      "model": "sonar-pro",
+      "role": "sub-agent"
+    },
+    "technical_analysis": {
+      "agent_id": "69996056746ef9435cac7ef5",
+      "name": "Technical Analysis Agent",
+      "provider": "Anthropic",
+      "model": "claude-sonnet-4-5",
+      "role": "sub-agent"
+    },
+    "critical_synthesis": {
+      "agent_id": "69996056c066ed107671abf6",
+      "name": "Critical Synthesis Agent",
+      "provider": "Anthropic",
+      "model": "claude-sonnet-4-5",
+      "role": "sub-agent"
+    },
+    "manager_agent": {
+      "agent_id": "6999606aceed43b6522c4563",
+      "name": "Research Analysis Coordinator",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "role": "manager",
+      "managed_agents": [
+        "6999603c0ab3a50ca2485479",
+        "69996056746ef9435cac7ef5",
+        "69996056c066ed107671abf6"
+      ]
+    }
+  }
+}

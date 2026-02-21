@@ -1,0 +1,53 @@
+{
+  "app_name": "ResearchLens",
+  "pattern": "manager-subagent",
+  "agents": {
+    "paper_retrieval_agent": {
+      "agent_id": "6999603c0ab3a50ca2485479",
+      "name": "Paper Retrieval Agent",
+      "type": "sub-agent",
+      "provider": "Perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.2,
+      "top_p": 1,
+      "response_schema_file": "response_schemas/paper_retrieval_agent_response.json"
+    },
+    "technical_analysis_agent": {
+      "agent_id": "69996056746ef9435cac7ef5",
+      "name": "Technical Analysis Agent",
+      "type": "sub-agent",
+      "provider": "Anthropic",
+      "model": "claude-sonnet-4-5",
+      "temperature": 0.3,
+      "top_p": 1,
+      "response_schema_file": "response_schemas/technical_analysis_agent_response.json"
+    },
+    "critical_synthesis_agent": {
+      "agent_id": "69996056c066ed107671abf6",
+      "name": "Critical Synthesis Agent",
+      "type": "sub-agent",
+      "provider": "Anthropic",
+      "model": "claude-sonnet-4-5",
+      "temperature": 0.4,
+      "top_p": 1,
+      "response_schema_file": "response_schemas/critical_synthesis_agent_response.json"
+    },
+    "research_analysis_coordinator": {
+      "agent_id": "6999606aceed43b6522c4563",
+      "name": "Research Analysis Coordinator",
+      "type": "manager",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "managed_agents": [
+        "6999603c0ab3a50ca2485479",
+        "69996056746ef9435cac7ef5",
+        "69996056c066ed107671abf6"
+      ],
+      "response_schema_file": "response_schemas/research_analysis_coordinator_response.json"
+    }
+  },
+  "primary_agent_id": "6999606aceed43b6522c4563",
+  "created_at": "2026-02-21"
+}

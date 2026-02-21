@@ -1,0 +1,36 @@
+{
+  "agent_name": "Paper Retrieval Agent",
+  "agent_id": "6999603c0ab3a50ca2485479",
+  "description": "Searches the web to find, fetch, and parse research paper content given a title, topic, or URL; returns raw structured text of the paper",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "paper_title": "string",
+    "authors": "string",
+    "publication_venue": "string",
+    "publication_year": "string",
+    "abstract": "string",
+    "methodology": "string",
+    "experimental_setup": "string",
+    "results": "string",
+    "conclusions": "string",
+    "full_content": "string",
+    "paper_url": "string",
+    "domain_tags": "string"
+  },
+  "example_response": {
+    "paper_title": "sample string",
+    "authors": "sample string",
+    "publication_venue": "sample string",
+    "publication_year": "sample string",
+    "abstract": "sample string",
+    "methodology": "sample string",
+    "experimental_setup": "sample string",
+    "results": "sample string",
+    "conclusions": "sample string",
+    "full_content": "sample string",
+    "paper_url": "sample string",
+    "domain_tags": "sample string"
+  }
+}
